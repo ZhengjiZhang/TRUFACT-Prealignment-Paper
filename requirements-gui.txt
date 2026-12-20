@@ -1,0 +1,9 @@
+# GUI interpreter on Windows x64, Python 3.11. Choose the compute environment in the GUI.
+PyQt6==6.11.0
+PyQt6-Qt6==6.11.2
+PyQt6-sip==13.12.0
+pyqtgraph==0.14.0
+numpy==2.4.6
+tifffile==2026.3.3
+pillow==12.2.0
+imagecodecs==2026.3.6

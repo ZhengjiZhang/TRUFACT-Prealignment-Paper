@@ -1,0 +1,47 @@
+{
+  "schema": "trufact-paper-source-v1",
+  "version": "v0.1.0",
+  "tag": "v0.1.0",
+  "development_code_revision": "b08ef1a0ea056fb2a847208c4fb22a00e87ad7c8",
+  "source_archive": "TRUFACT-Prealignment-Paper-v0.1.0.zip",
+  "samples": [
+    {
+      "file": "ex_vivo_M1_2P.tif",
+      "sha256": "74bb077cf9dd8fff57dee7f0045ceba5a0e5d15d635ea38abd3b0585a4379412",
+      "in_git": true
+    },
+    {
+      "file": "in_vivo_M1_2P.tif",
+      "sha256": "acbf6e5e156eaea3498326ae3065eca57acbba9d6b12dc68b2228c9fb95a778d",
+      "in_git": true
+    },
+    {
+      "file": "02_one_plane_to_stack/ex_vivo_zstack_22_planes.tif",
+      "sha256": "c92d0a88df371a995a640894d6ff3c918eeaa75fffc5ef41e1c7e82feae7a471",
+      "in_git": false
+    },
+    {
+      "file": "02_one_plane_to_stack/in_vivo_single_plane.tif",
+      "sha256": "88a6c3c679db2ff5b42ba2d7868f06a35017d4561777a1b05c344a6320e6cbe2",
+      "in_git": false
+    },
+    {
+      "file": "03_stack_to_stack_Dataset2/ex_vivo_Dataset2_zstack.tif",
+      "sha256": "220f9c0609be27e4e07e18f5e1424527e70aa32e5b24e69552a23cd4bd7ca06b",
+      "in_git": false
+    },
+    {
+      "file": "03_stack_to_stack_Dataset2/in_vivo_Dataset2_z033.tif",
+      "sha256": "ca809d349236ac9fc0330f9707c333b4de94d1e6c5f9d988971dca5b4ec07c65",
+      "in_git": false
+    },
+    {
+      "file": "03_stack_to_stack_Dataset2/in_vivo_Dataset2_zstack.tif",
+      "sha256": "86f3d6ae3d7a6ac200af85fa5728d2a1411c6fc5208ab09723c5ec053f54bb47",
+      "in_git": false
+    }
+  ],
+  "sample_archive": "TRUFACT-Example-Data.zip",
+  "sample_archive_sha256": "90c4bd03d66557389cb16d7f2ff42c63df4d6d818029ed284cab28ab2e573f20",
+  "checksum_file": "SHA256SUMS.txt"
+}

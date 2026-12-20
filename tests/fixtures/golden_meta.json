@@ -1,0 +1,24 @@
+{
+  "numpy": "2.4.4",
+  "scipy": "1.17.1",
+  "python": "3.11.15",
+  "gui": {
+    "k": 10,
+    "k_b": 14,
+    "n_neighbors": 12,
+    "code_tol": 0.1,
+    "max_hyp": 10000,
+    "inlier_thr": 12.0,
+    "scale_tol": 0.15,
+    "min_scale_band": 0.05,
+    "seed": 42,
+    "check_flip": true,
+    "refine_max_iters": 5,
+    "ka": 10,
+    "n0": 4,
+    "search_frac": 1.5,
+    "constell_frac": 0.2,
+    "n_null": 6
+  },
+  "prior_err": 0.05
+}

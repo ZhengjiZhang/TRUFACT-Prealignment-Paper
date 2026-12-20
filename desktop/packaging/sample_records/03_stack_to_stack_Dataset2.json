@@ -1,0 +1,38 @@
+[
+  {
+    "file": "in_vivo_Dataset2_zstack.tif",
+    "source": "Dataset2_invivo_Step5um_S1H1_invivo_2color_target_z33.tif",
+    "source_channel_zero_based": 1,
+    "shape": [
+      121,
+      512,
+      512
+    ],
+    "dtype": "uint16",
+    "pixel_sha256": "2a1e2eacd5b6a389417c456c9c80124ab9967192fb7482f3472ac0f67acad3e8"
+  },
+  {
+    "file": "in_vivo_Dataset2_z033.tif",
+    "source": "Dataset2_invivo_Step5um_S1H1_invivo_2color_target_z33.tif",
+    "source_channel_zero_based": 1,
+    "shape": [
+      512,
+      512
+    ],
+    "dtype": "uint16",
+    "pixel_sha256": "a2954838b9e0d0c24a7cf3c8e7e328f81ea5e4a90bad5924baff24f331fdc209",
+    "source_plane_one_based": 33
+  },
+  {
+    "file": "ex_vivo_Dataset2_zstack.tif",
+    "source": "Dataset2_exvivo_Step2um_Slice1_S1H1_zstack_invivo33_z28_RAW.tif",
+    "source_channel_zero_based": 1,
+    "shape": [
+      42,
+      1024,
+      1024
+    ],
+    "dtype": "uint16",
+    "pixel_sha256": "e8497e8a64ec64408052475e379d303be95818565957b32de8eb39f1f7fe6ae4"
+  }
+]

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trufact-desktop"
+dynamic = ["version"]
+description = "TRU-FACT Pre-alignment for Windows, desktop registration and SomaPrint cell matching"
+requires-python = ">=3.10"
+dependencies = ["trufact-alignment", "PyQt6>=6.7,<7", "pyqtgraph>=0.14,<0.15"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.gui-scripts]
+trufact-desktop = "trufact_desktop.__main__:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "trufact_desktop.version.RELEASE_VERSION"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+trufact_desktop = ["example_data/*.tif", "example_data/*.txt",
+                   "example_data/*/*.tif", "styles/*.qss"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", ".."]
+addopts = "-q"

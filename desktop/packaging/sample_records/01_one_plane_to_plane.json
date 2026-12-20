@@ -1,0 +1,80 @@
+{
+  "dataset": "2_M1_2P_WangEtAl_Fig2",
+  "operation": "Copy existing single-channel green extractions byte-for-byte; verify against original channels; preserve metadata",
+  "images": [
+    {
+      "file": "in_vivo_M1_2P.tif",
+      "source_file": "invivo_S1H1AVG_160um-zoom2-biColor_00001_flippixellength_1d31.tif",
+      "source_sha256": "54d60f668d7300e1575754d61df1dd7f6f8a7810e38a66d158657530734fa3bd",
+      "source_channel_zero_based": 0,
+      "channel_identification": "ImageJ LUT [0, 255, 0]",
+      "shape_yx": [
+        512,
+        512
+      ],
+      "dtype": "uint16",
+      "pixel_sha256": "2b243fbfaae0155b9c1c1b227729f69f635e6b4c570647447d1cb7c7a2cc314d",
+      "sha256": "acbf6e5e156eaea3498326ae3065eca57acbba9d6b12dc68b2228c9fb95a778d",
+      "output_resolution": {
+        "XResolution": [
+          145869,
+          50000
+        ],
+        "YResolution": [
+          145869,
+          50000
+        ],
+        "ResolutionUnit": 1
+      },
+      "output_imagej_metadata": {
+        "ImageJ": "1.11a",
+        "images": 1,
+        "hyperstack": true,
+        "mode": "grayscale",
+        "unit": "micron",
+        "cf": 0,
+        "c0": -32768.0,
+        "c1": 1.0,
+        "vunit": "Gray Value",
+        "min": 32752.0,
+        "max": 33797.0
+      },
+      "calibration_note": "Use 1.31 um/px from the original in-vivo filename for SomaPrint. Embedded TIFF resolution differs and is preserved, not corrected."
+    },
+    {
+      "file": "ex_vivo_M1_2P.tif",
+      "source_file": "exvivoS1H1_z160_confocal_maxzproj3.tif",
+      "source_sha256": "1462f8815784e7458e86f72ade3ffb3385932b36a1053a7367c11a976cd8cb10",
+      "source_channel_zero_based": 1,
+      "channel_identification": "ImageJ LUT [0, 255, 0]",
+      "shape_yx": [
+        1024,
+        1024
+      ],
+      "dtype": "uint16",
+      "pixel_sha256": "2de79ef4944dd9fff7caeea1aaae4d18e45f3a74ddf1d25d69216da7db1fa991",
+      "sha256": "74bb077cf9dd8fff57dee7f0045ceba5a0e5d15d635ea38abd3b0585a4379412",
+      "output_resolution": {
+        "XResolution": [
+          1408001,
+          1000000
+        ],
+        "YResolution": [
+          1408001,
+          1000000
+        ],
+        "ResolutionUnit": 1
+      },
+      "output_imagej_metadata": {
+        "ImageJ": "1.11a",
+        "images": 1,
+        "hyperstack": true,
+        "mode": "grayscale",
+        "unit": "\\u00B5m",
+        "min": 0.0,
+        "max": 29952.0
+      },
+      "calibration_note": "Original extracted TIFF metadata preserved; not independently calibrated."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trufact-alignment"
+version = "0.1.0"
+description = "TRU-FACT pre-alignment of in-vivo and ex-vivo images using cell centroids"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "numba",
+    "tifffile",
+    "pillow",
+    "pandas",
+    "matplotlib",
+    "psutil",
+    "scikit-image",
+    "scikit-learn",     # somaprint.statistics (the GMM fit) imports it unconditionally (review R8)
+    "roifile",
+    "packaging",         # requirement names and version constraints in doctor
+]
+
+[project.optional-dependencies]
+seg = ["cellpose"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["trufact_alignment", "somaprint"]
+
+[tool.setuptools.package-data]
+somaprint = ["README_devnotes.md"]

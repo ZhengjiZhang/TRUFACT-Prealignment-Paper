@@ -1,0 +1,25 @@
+[
+  {
+    "file": "in_vivo_single_plane.tif",
+    "source": "invivo_M1AVG_190um-zoom2-biColor_flip_in vivo avg-composite_pixellength_1d31.jpg",
+    "source_channel_zero_based": 1,
+    "shape": [
+      512,
+      512
+    ],
+    "dtype": "uint8",
+    "pixel_sha256": "108e84ed7c1e649f4e12bcee1387a8e13e4db15640f4f8596eeb117ebcae57b2"
+  },
+  {
+    "file": "ex_vivo_zstack_22_planes.tif",
+    "source": "combined_green_zstack.tif",
+    "source_channel_zero_based": 0,
+    "shape": [
+      22,
+      1024,
+      1024
+    ],
+    "dtype": "uint16",
+    "pixel_sha256": "126c83e77c08b7a62828afd7fdb3633c6e530245eb89472239b23672eef3496b"
+  }
+]
